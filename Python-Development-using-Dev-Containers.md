@@ -11,7 +11,7 @@ Steps:
     * Remote Development
 
 2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
-    * Open the Command Palette and run the ** Dev Containers: New Dev Container...** command. 
+    * Open the Command Palette and run the **Dev Containers: New Dev Container...** command. 
     * Select the container configuration template for **Python 3 & PostgreSQL**.
     * Replace the default Dev Container Name with a descriptive name for your development environment.
     * Hit [Enter] or select the **Create Dev Container** option under the Command Palette.
