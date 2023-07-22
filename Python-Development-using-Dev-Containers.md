@@ -13,5 +13,7 @@ Steps:
     * Open the Command Palette and run the following command: **Dev Containers: New Dev Container...**
     * Select the **Python 3 & PostgreSQL** container configuration template.
     * Replace the default Dev Container Name with a descriptive name for your development environment.
-    * Allow the Dev Containers extension to complete the process of downloading and building a new Ubuntu-based Dev Container instance, pre-configured for Python development.
+    * Allow the Dev Containers extension to complete the process of downloading the configuration template and building a new Ubuntu-based Dev Container instance, pre-configured for Python development, based on specifications from the template. Using the Dev Containers attachment, VSCode will automatically start up and attach itself to the newly created Dev Container for development activities.
+3. Install pyenv
+
 
