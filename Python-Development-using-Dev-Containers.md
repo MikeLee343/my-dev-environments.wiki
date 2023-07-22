@@ -1,9 +1,10 @@
 # Motivation
 
-## Setup - Step 1a \[Windows]
-- Requirement(s):
-	- Chocolately Windows Package Manager 
-	- PowerShell session as Administrator
+## Setup
+Requirement(s):
+* VSCode
+* Docker Desktop
+
 - Step(s):
 	- Using Chocolatey, install Pyenv (pyenv-win)
 		- > choco install pyenv-win
