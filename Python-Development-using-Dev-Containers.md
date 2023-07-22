@@ -2,8 +2,9 @@
 
 Requirement(s):
 * Visual Studio Code
+    * https://code.visualstudio.com/
 * Docker Desktop
-    * Stuff
+    * https://www.docker.com/products/docker-desktop/
 
 
 ## Setup - Step 1b \[Linux]
