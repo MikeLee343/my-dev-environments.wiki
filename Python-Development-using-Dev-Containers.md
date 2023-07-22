@@ -12,11 +12,11 @@ Steps:
 2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
     * Open the Command Palette and run the following command: 
         ```
-        **Dev Containers: New Dev Container...**
+        Dev Containers: New Dev Container...
         ```
     * Select the following container configuration template:
         ```
-        **Python 3 & PostgreSQL**
+        Python 3 & PostgreSQL
         ```
     * Replace the default Dev Container Name with a descriptive name for your development environment.
     * Hit [Enter] or select the **Create Dev Container** option under the Command Palette.
