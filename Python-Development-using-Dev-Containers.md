@@ -1,14 +1,14 @@
-# Value Proposition:
+# Value Proposition
 * Development Environment tooling isolation via **VSCode Dev Containers** and **Docker Desktop**.
 * Python interpreter version management via **pyenv**.
 * Python virtual environment and dependency management via **Pipenv**.
 
-# Requirements:
+# Requirements
 * **Windows, MacOS or Linux Desktop**
 * [**Visual Studio Code**](https://code.visualstudio.com/)
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
-# Steps:
+# Setup Guide
 1. Confirm the following Extensions are installed in your Visual Studio Code instance.
     * Dev Containers
     * Remote Development
