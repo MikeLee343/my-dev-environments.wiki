@@ -1,7 +1,7 @@
 # Motivation
 
-## Setup
-Requirement(s):
+# Setup
+## Requirement(s):
 * VSCode
 * Docker Desktop
 
