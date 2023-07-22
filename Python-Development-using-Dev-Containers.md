@@ -1,16 +1,21 @@
 ## Setup
 
+Value Proposition:
+* Development Environment isolation via VSCode Dev Containers and Docker Desktop.
+* Python interpreter version management via pyenv.
+* Python virtual environment and dependency management via Pipenv.
+
 Requirements:
 * **Windows, MacOS or Linux Desktop**
 * [**Visual Studio Code**](https://code.visualstudio.com/)
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 Steps:
-1. Confirm the following Extensions are installed in your Visual Studio Code instance:
+1. Confirm the following Extensions are installed in your Visual Studio Code instance.
     * Dev Containers
     * Remote Development
 
-2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
+2. Create a new **Python 3 & PostgreSQL** container from the Visual Studio Command Palette.
     * Open the Command Palette and run the **Dev Containers: New Dev Container...** command. 
     * Select the container configuration template for **Python 3 & PostgreSQL**.
     * Replace the default Dev Container Name with a descriptive name for your development environment.
