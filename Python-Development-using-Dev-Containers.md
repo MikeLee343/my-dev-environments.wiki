@@ -13,5 +13,5 @@ Steps:
     * Open the Command Palette and run the following command: **Dev Containers: New Dev Container...**
     * Select the **Python 3 & PostgreSQL** container configuration template.
     * Replace the default Dev Container Name with a descriptive name for your development environment.
-    * Standby as the Dev Containers extension downloads and builds a Ubuntu-based Dev Container, pre-configured for Python development.
+    * Allow the Dev Containers extension to complete the process of downloading and building a new Ubuntu-based Dev Container instance, pre-configured for Python development.
 
