@@ -3,7 +3,7 @@
 Requirements:
 * **Windows, MacOS or Linux Desktop**
 * [**Visual Studio Code**](https://code.visualstudio.com/)
-* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+* [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 Steps:
 1. Confirm the following Extensions are installed in your Visual Studio Code instance:
