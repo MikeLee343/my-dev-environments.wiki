@@ -1,10 +1,8 @@
 ## Setup
 
 Requirement(s):
-* Visual Studio Code
-    * https://code.visualstudio.com/
-* Docker Desktop
-    * https://www.docker.com/products/docker-desktop/
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Docker Desktop] (https://www.docker.com/products/docker-desktop/)
 
 
 ## Setup - Step 1b \[Linux]
