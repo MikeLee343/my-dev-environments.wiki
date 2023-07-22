@@ -3,7 +3,7 @@
 Requirement(s):
 * Visual Studio Code
 * Docker Desktop
- * Stuff
+    * Stuff
 
 
 ## Setup - Step 1b \[Linux]
