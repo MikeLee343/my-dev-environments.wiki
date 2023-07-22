@@ -9,11 +9,15 @@ Steps:
 1. Confirm the following Extensions are installed in your Visual Studio Code instance:
     * **Dev Containers**
     * **Remote Development**
-2. From the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
+2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
     * Open the Command Palette and run the following command: **Dev Containers: New Dev Container...**
     * Select the **Python 3 & PostgreSQL** container configuration template.
     * Replace the default Dev Container Name with a descriptive name for your development environment.
-    * Allow the Dev Containers extension to complete the process of downloading the configuration template and building a new Ubuntu-based Dev Container instance, pre-configured for Python development, based on specifications from the template. Using the Dev Containers attachment, VSCode will automatically start up and attach itself to the newly created Dev Container for development activities.
-3. Install pyenv
+    * Hit [Enter] or select the **Create Dev Container** option under the Command Palette.
+    * Allow the Dev Containers extension to complete the process of downloading the configuration template and building a new Ubuntu-based Dev Container instance, pre-configured for Python development, based on specifications from the template. Upon completion, VSCode will automatically start up and attach itself to the newly created Dev Container for development activities.
+3. Using the Visual Studio Terminal, install **pyenv** within your newly created and attached Python Dev Container.
+    * Run the following command to download and execute the installation script maintained at [**pyenv-installer**](https://github.com/pyenv/pyenv-installer/):
+        * curl https://pyenv.run | bash
+    * Update your .profile and .bashrc files, per the script's output.
 
 
