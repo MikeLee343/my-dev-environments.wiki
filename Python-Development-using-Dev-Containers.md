@@ -26,7 +26,7 @@ Steps:
         ```
         code ~/.profile
         ```
-    * Append the following bash commands to the end of the file:
+    * Append and save the following bash commands to the end of the file:
         ```
         export PYENV_ROOT="$HOME/.pyenv"
         command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
@@ -36,7 +36,7 @@ Steps:
         ```
         code ~/.bashrc
         ```
-    * Append the following bash commands to the end of the file:
+    * Append and save the following bash commands to the end of the file:
         ```
         export PYENV_ROOT="$HOME/.pyenv"
         command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
