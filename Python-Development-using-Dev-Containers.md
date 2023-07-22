@@ -11,8 +11,13 @@ Steps:
     * **Remote Development**
 2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
     * Open the Command Palette and run the following command: 
-        * **Dev Containers: New Dev Container...**
-    * Select the **Python 3 & PostgreSQL** container configuration template.
+        ```
+        **Dev Containers: New Dev Container...**
+        ```
+    * Select the following container configuration template:
+        ```
+        **Python 3 & PostgreSQL**
+        ```
     * Replace the default Dev Container Name with a descriptive name for your development environment.
     * Hit [Enter] or select the **Create Dev Container** option under the Command Palette.
     * Allow the Dev Containers extension to complete the process of downloading the configuration template and building a new Ubuntu-based Dev Container instance, pre-configured for Python development, based on specifications from the template. Upon completion, VSCode will automatically start up and attach itself to the newly created Dev Container for development activities.
