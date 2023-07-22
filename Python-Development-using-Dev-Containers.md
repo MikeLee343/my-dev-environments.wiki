@@ -19,6 +19,6 @@ Steps:
 3. Using the Visual Studio Terminal, install **pyenv** within your newly created and attached Python Dev Container.
     * Run the following command to download and execute the installation script maintained at [**pyenv-installer**](https://github.com/pyenv/pyenv-installer/):
         * curl https://pyenv.run | bash
-    * Update your .profile and .bashrc files, per the script's output.
+    * Update your **.profile** and **.bashrc** files, per the script's output.
 
 
