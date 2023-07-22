@@ -1,6 +1,7 @@
 ## Setup
 
 Requirement(s):
+* Windows, MacOS or Linux Desktop
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
