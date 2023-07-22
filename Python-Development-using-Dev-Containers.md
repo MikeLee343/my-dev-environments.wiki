@@ -1,13 +1,10 @@
-# Motivation
+## Setup
 
-# Setup
-## Requirement(s):
-* VSCode
+Requirement(s):
+* Visual Studio Code
 * Docker Desktop
+ * Stuff
 
-- Step(s):
-	- Using Chocolatey, install Pyenv (pyenv-win)
-		- > choco install pyenv-win
 
 ## Setup - Step 1b \[Linux]
 - Requirement(s):
