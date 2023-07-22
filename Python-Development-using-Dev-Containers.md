@@ -7,12 +7,9 @@ Requirements:
 
 Steps:
 1. Confirm the following Extensions are installed in your Visual Studio Code instance:
-    ```
-    Dev Containers
-    ```
-    ```
-    Remote Development
-    ```
+    * Dev Containers
+    * Remote Development
+
 2. Using the Visual Studio Command Palette, create a new **Python 3 & PostgreSQL** container.
     * Open the Command Palette and run the following command: 
         ```
