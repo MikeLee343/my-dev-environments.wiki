@@ -9,7 +9,7 @@
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 # Setup Guide
-1. Create a new directory for your project or git clone a repo to your local project folder.  
+1. Create a new directory for your project or git clone the desired repository into your local project folder.  
 
 2. Open your project folder in Visual Studio Code.
 
