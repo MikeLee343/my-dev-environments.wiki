@@ -54,3 +54,29 @@
         command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
         eval "$(pyenv init -)"
         ```
+	- Using the global Python interpreter environment, install Pipenv and add Pipenv to the user's PATH.
+		- > pip install pipenv --user
+		- > pip install --upgrade pip
+
+6. Using the Visual Studio Terminal and **pyenv**, install required versions(s) of the Python interpreter + set the desired global version within your Dev Container.
+    * Update pyenv, its plugins including the list of available versions:
+        ```
+        pyenv update
+        ```
+    * List versions installed:
+        ```
+        pyenv versions
+        ```
+    * List available versions available for download:
+        ```
+        pyenv install --list
+        ```
+    * Install desired version of Python interpreter:
+        ```
+        pyenv install <version>
+        ```
+    * Set desired global version of Python interpreter:
+        ```
+        pyenv global <version>
+        ```
+
