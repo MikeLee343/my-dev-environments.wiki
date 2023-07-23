@@ -9,7 +9,7 @@
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 # Setup Guide
-1. Create a new directory for your project or git clone a repo to your project folder.  Open your project folder in VSCode.
+1. Create a new directory for your project or git clone a repo to your local project folder.  Open your project folder in VSCode.
 
 2. Confirm the following Extensions are installed in your Visual Studio Code instance.
     * Dev Containers
