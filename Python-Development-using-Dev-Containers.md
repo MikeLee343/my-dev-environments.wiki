@@ -93,3 +93,12 @@
         ```
         pipenv --python <project version>
         ```
+8. Visual Studio Code will attempt to "find" the correct version of Python interpreter.  It's useful to explicitly specify the Python interpreter that should be used.
+    * Open the Command Palette and run the **Python: Clear Cache and Reload Window** command.
+    * Open the Command Palette and run the **Python: Select Interpreter** command.
+    * From the Command Palette, select the Python interpreter entry with the **Pipenv** designation on the right.
+
+9. Finalize your Dev Container setup.
+    * Close any open Visual Studio Code Terminal sessions.
+
+Congratulations, your Python Environment is ready for use with Visual Studio Code!
