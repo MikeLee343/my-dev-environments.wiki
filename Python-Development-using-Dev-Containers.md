@@ -1,7 +1,7 @@
 # Value Proposition
-* Development Environment tooling isolation via **VSCode Dev Containers** and **Docker Desktop**.
-* Python interpreter version management via **pyenv**.
-* Python virtual environment and dependency management via **Pipenv**.
+* Support development environment tooling isolation between projects on a single desktop via **VSCode Dev Containers**.
+* Simplified Python interpreter version management via **pyenv**.
+* Simplified virtual environment and dependency management via **Pipenv**.
 
 # Requirements
 * **Windows, MacOS or Linux Desktop**
@@ -11,15 +11,19 @@
 # Setup Guide
 1. Create a new directory for your project or git clone a repo to your local project folder.  
 
-2. Open your project folder in VSCode.
+2. Open your project folder in Visual Studio Code.
 
 3. Confirm the following Extensions are installed in your Visual Studio Code instance.
     * Dev Containers
     * Remote Development
 
-4. Create a new **Python 3 & PostgreSQL** container from the Visual Studio Command Palette.
-    * Open the Command Palette and run the **Dev Containers: New Dev Container...** command. 
-    * Select the container configuration template for **Python 3 & PostgreSQL**.
+4. Reopen the active project folder in a Dev Container.
+    * Open the Command Palette and run the **Dev Containers: Reopen in Container** command. 
+    * From the Command Palette, select the following configuration options:
+        * **From a predefined container configuration definition...**
+        * **Python 3 & PostgreSQL** 
+        * **3.11-bullseye (default)** 
+        * **Ok** or **[Enter]**
     * Replace the default Dev Container Name with a descriptive name for your development environment.
     * Hit [Enter] or select the **Create Dev Container** option under the Command Palette.
     * Allow the Dev Containers extension to complete the process of downloading the configuration template and building a new Ubuntu-based Dev Container instance, pre-configured for Python development, based on specifications from the template. Upon completion, VSCode will automatically start up and attach itself to the newly created Dev Container for development activities.
