@@ -2,6 +2,7 @@
 * Support development environment tooling isolation between projects on a single desktop via **VSCode Dev Containers**.
 * Simplified Python interpreter version management via **pyenv**.
 * Simplified virtual environment and dependency management via **Pipenv**.
+* Bundled **Postgres** Container.
 
 # Requirements
 * **Windows, MacOS or Linux Desktop**
@@ -29,7 +30,7 @@
         * The extension will automatically start up and attach itself to the newly created Dev Container for development activities. 
         * The extension will configure your Dev Container to bind mount your local, active workspace, overriding the default mount defined in the configuration template.
 
-5. Using the Visual Studio Terminal, install **pyenv** within your newly created and attached Python Dev Container.
+5. Open the Visual Studio Terminal and use the following steps to install **pyenv** within your Python Dev Container.
     * Run the following command to download and execute the installation script maintained at [**pyenv-installer**](https://github.com/pyenv/pyenv-installer/):
         ```
         curl https://pyenv.run | bash
@@ -54,11 +55,8 @@
         command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
         eval "$(pyenv init -)"
         ```
-	- Using the global Python interpreter environment, install Pipenv and add Pipenv to the user's PATH.
-		- > pip install pipenv --user
-		- > pip install --upgrade pip
 
-6. Using the Visual Studio Terminal and **pyenv**, install required versions(s) of the Python interpreter + set the desired global version within your Dev Container.
+6. Use **pyenv** to install required versions(s) of the Python interpreter within your Dev Container.
     * Update pyenv, its plugins including the list of available versions:
         ```
         pyenv update
@@ -80,3 +78,15 @@
         pyenv global <version>
         ```
 
+6. The **pip** utility gets installed with your global Python interpreter.  Use **pip** to install **pipenv**.
+    * Update pip package, using pip:
+        ```
+        pip install --upgrade pip
+        ```
+    * Install pipenv package globally for the current Dev Container/pyenv environment user:
+        ```
+        pip install pipenv --user
+        ```
+
+7. The **pipenv** tool supports virtual environment management and more robust dependency management over **pip**.  Use **pipenv** to create a new a Python virtual environment within your Dev Container.
+    * pipenv --python <project version>
