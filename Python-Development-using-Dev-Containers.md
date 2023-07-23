@@ -89,4 +89,7 @@
         ```
 
 7. The **pipenv** tool supports virtual environment management and more robust dependency management over **pip**.  Use **pipenv** to create a new a Python virtual environment within your Dev Container.
-    * pipenv --python <project version>
+    * Create a new Python virtual environment using your desired Python interpreter version:
+        ```
+        pipenv --python <project version>
+        ```
