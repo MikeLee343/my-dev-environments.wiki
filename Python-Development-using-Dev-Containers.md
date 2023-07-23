@@ -93,7 +93,7 @@
         ```
         pipenv --python <project version>
         ```
-8. Visual Studio Code will attempt to "find" the correct version of Python interpreter.  It's useful to explicitly specify the Python interpreter that should be used.
+8. Visual Studio Code will attempt to "find" the correct version of Python interpreter, but it's useful to explicitly specify the Python interpreter that should be used.
     * Open the Command Palette and run the **Python: Clear Cache and Reload Window** command.
     * Open the Command Palette and run the **Python: Select Interpreter** command.
     * From the Command Palette, select the Python interpreter entry with the **Pipenv** designation on the right.
