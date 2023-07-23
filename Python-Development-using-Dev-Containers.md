@@ -101,4 +101,4 @@
 9. Finalize your Dev Container setup.
     * Close any open Visual Studio Code Terminal sessions.
 
-Congratulations, your Python Environment is ready for use with Visual Studio Code!
+Congratulations, your Python Environment with **pyenv** and **pipenv** is ready for use with Visual Studio Code!
