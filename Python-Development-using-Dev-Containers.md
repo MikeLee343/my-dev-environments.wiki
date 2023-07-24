@@ -13,7 +13,7 @@
 ## Create New Project or Clone Project Repo Locally
 1. Create a new directory for your project or git clone the desired repository into your local project directory.  
 
-## Reopen Project in Visual Studio Dev Container
+## Reopen Project in Python Dev Container
 2. Open your project directory in Visual Studio Code.
 
 3. Confirm the following Extensions are installed in your Visual Studio Code instance.
