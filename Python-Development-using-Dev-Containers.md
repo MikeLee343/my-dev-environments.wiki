@@ -32,7 +32,7 @@
         * The extension will automatically start up and attach itself to the newly created Dev Container for development activities. 
         * The extension will configure your Dev Container to bind mount your local, active workspace, overriding the default mount defined in the configuration template.
 
-## Install Development-specific Python interpreter with pyenv
+## Install Development Python interpreter with pyenv
 5. Open the Visual Studio Terminal and use the following steps to install **pyenv** within your Python Dev Container.
     * Run the following command to download and execute the installation script maintained at [**pyenv-installer**](https://github.com/pyenv/pyenv-installer/):
         ```
