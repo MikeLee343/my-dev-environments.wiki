@@ -10,8 +10,10 @@
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 # Setup Guide
+## Create New Project or Clone Project Repo Locally
 1. Create a new directory for your project or git clone the desired repository into your local project directory.  
 
+## Reopen Project in Visual Studio Dev Container
 2. Open your project directory in Visual Studio Code.
 
 3. Confirm the following Extensions are installed in your Visual Studio Code instance.
@@ -30,6 +32,7 @@
         * The extension will automatically start up and attach itself to the newly created Dev Container for development activities. 
         * The extension will configure your Dev Container to bind mount your local, active workspace, overriding the default mount defined in the configuration template.
 
+## Install Development-specific Python interpreter with pyenv
 5. Open the Visual Studio Terminal and use the following steps to install **pyenv** within your Python Dev Container.
     * Run the following command to download and execute the installation script maintained at [**pyenv-installer**](https://github.com/pyenv/pyenv-installer/):
         ```
@@ -56,7 +59,7 @@
         eval "$(pyenv init -)"
         ```
 
-6. Use **pyenv** to install required versions(s) of the Python interpreter within your Dev Container.
+6. Use **pyenv** to install required versions of the Python interpreter within your Dev Container.
     * Update pyenv, its plugins including the list of available versions:
         ```
         pyenv update
@@ -78,6 +81,7 @@
         pyenv global <version>
         ```
 
+## Create Development Virtual Environment with pipenv
 6. The **pip** utility gets installed with your global Python interpreter.  Use **pip** to install **pipenv**.
     * Update pip package, using pip:
         ```
@@ -93,6 +97,8 @@
         ```
         pipenv --python <project version>
         ```
+
+## Set Project Python Interpreter Version Used by Visual Studio Code IDE
 8. Visual Studio Code will attempt to "find" the correct version of Python interpreter, but it's better to explicitly specify the Python interpreter that should be used.
     * Open the Command Palette and run the **Python: Clear Cache and Reload Window** command.
     * Open the Command Palette and run the **Python: Select Interpreter** command.
