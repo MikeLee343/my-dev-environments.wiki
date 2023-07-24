@@ -10,7 +10,7 @@
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
 # Setup Guide
-## Create New Project or Clone Project Repo Locally
+## Create New Project or Clone Project Locally
 1. Create a new directory for your project or git clone the desired repository into your local project directory.  
 
 ## Reopen Project in Python Dev Container
