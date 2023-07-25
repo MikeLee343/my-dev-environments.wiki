@@ -58,8 +58,9 @@
         command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
         eval "$(pyenv init -)"
         ```
+    * Close any open Visual Studio Code Terminal sessions.
 
-6. Use **pyenv** to install required versions of the Python interpreter within your Dev Container.
+6. Reopen the Visual Studio Terminal and use the following steps to install your development Python interpreter within your Dev Container. 
     * Update pyenv, its plugins including the list of available versions:
         ```
         pyenv update
