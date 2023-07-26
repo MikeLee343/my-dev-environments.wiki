@@ -5,6 +5,7 @@
 * [**Python Development Container**](https://github.com/MikeLee343/my-dev-environments/wiki/Python-Development-using-Dev-Containers)
 
 # pipenv
+In the context of the development container we are working with, pipenv takes the place of venv and pip, managing the virtual environment, package installation and package dependencies.  Use pipenv to install and manage packages within the development container.
 ## Common Commands
 * Initialize pipenv virtual environment, if not automatically activated
     * pipenv shell
