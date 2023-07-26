@@ -9,7 +9,7 @@
 * [**Visual Studio Code**](https://code.visualstudio.com/)
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
-# Setup Steps
+# Setup Steps (Est. Time ~10 mins)
 ## Create New Project or Clone Project Locally
 1. Create a new directory for your project or git clone the desired repository into your local project directory.  
 
@@ -22,6 +22,7 @@
 
 4. Reopen the active project directory in a Dev Container.
     * Open the Command Palette and run the **Dev Containers: Reopen in Container** command. 
+    * Alternately, if missing, run the **Dev Containers: Open Folder in Container...** command, selecting the project directory when prompted.
     * From the Command Palette, select the following configuration options:
         * **From a predefined container configuration definition...**
         * **Python 3 & PostgreSQL** 
