@@ -9,7 +9,7 @@
 * [**Visual Studio Code**](https://code.visualstudio.com/)
 * [**Docker Desktop**](https://www.docker.com/products/docker-desktop/)
 
-# Setup Steps (Est. Time ~10 mins)
+# Setup Steps (~10 mins)
 ## Create New Project or Clone Project Locally
 1. Create a new directory for your project or git clone the desired repository into your local project directory.  
 
