@@ -4,7 +4,7 @@
 # Requirements
 * [**Python Development Container**](https://github.com/MikeLee343/my-dev-environments/wiki/Python-Development-using-Dev-Containers)
 
-# pip -> pipenv
+# pipenv
 ## Common Commands
 * Initialize pipenv virtual environment, if not automatically activated
     * pipenv shell
