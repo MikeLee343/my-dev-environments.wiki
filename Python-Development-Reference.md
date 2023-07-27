@@ -5,7 +5,7 @@
 * [**Python Development Container**](https://github.com/MikeLee343/my-dev-environments/wiki/Python-Development-using-Dev-Containers)
 
 # pipenv
-In the context of the development container we are working with, **pipenv** takes the place of **venv** and **pip**, managing the virtual environment, package installation and package dependencies.  To this end, pipenv maintains and supports **pipfile** and **pipfile.lock** files for the purposes of tracking dependencies within the pipenv virtual environment of your project's development container.
+**pipenv** serves the purposes of **venv** and **pip**, managing concerns related to virtual environments, package installation and package dependencies.  pipenv, and its commands, manage **pipfile** and **pipfile.lock** files for the purpose of tracking dependencies within your Python projects.
 ## Common Commands
 * Initialize pipenv virtual environment, if not automatically activated
     * pipenv shell
