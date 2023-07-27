@@ -9,12 +9,12 @@
 ## Useful Commands
 * Initialize pipenv virtual environment, if not automatically activated
     * pipenv shell
-* Install package <package name> + dependencies
-    * pipenv install <package name>
+* Install package \<package name> + dependencies
+    * pipenv install \<package name>
 * List installed packages + dependencies
     * pipenv graph
 * Rehydrate project packages + dependencies from pipfile/pipfile.lock
     * pipenv install
-* Uninstall package <package Name> + dependencies
-    * pipenv uninstall <package name>
+* Uninstall package \<package Name> + dependencies
+    * pipenv uninstall \<package name>
 
