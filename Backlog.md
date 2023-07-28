@@ -1,5 +1,5 @@
 Research Items
-- UI Component Libraries
+- Candidate UI Component Libraries
     - [**Syncfusion**](https://www.syncfusion.com/)
     - [**DevExpress**](https://www.devexpress.com/)
     - Research:
